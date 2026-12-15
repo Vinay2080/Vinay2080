@@ -7,7 +7,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Vinay2080-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vinay2080)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinay-patil-502b7b341/)
 [![Live Demo](https://img.shields.io/badge/Live_System-app.verloren.dev-10B981?style=for-the-badge&logo=icloud&logoColor=white)](https://app.verloren.dev)
-[![JetBrains Plugin](https://img.shields.io/badge/JetBrains-200%2B_Installs-7C3AED?style=for-the-badge&logo=jetbrains&logoColor=white)](https://plugins.jetbrains.com/plugin/33986-midnight-compact-language)
+[![JetBrains Plugin](https://img.shields.io/badge/JetBrains-300%2B_Installs-7C3AED?style=for-the-badge&logo=jetbrains&logoColor=white)](https://plugins.jetbrains.com/plugin/33986-midnight-compact-language)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shaking.121@gmail.com)
 
 <br/><br/>
@@ -25,7 +25,7 @@
 | **🏢 Docnish** *(Backend Intern)* | Dual-DB MongoDB pool isolation · Event-driven async i18n · AWS S3 & Socket.io | `Zero pool contention` · `RBAC + JWT` |
 | **⚡ [Peronella](https://github.com/Vinay2080/peronella)** | Microservices + Event-Driven GPU compute exchange (`Java 25 · Spring Boot 4.2 · Kafka`) | `Hexagonal Core` · `ArchUnit + NullAway` |
 | **🛡️ [Dragon of North](https://github.com/Vinay2080/dragon-of-north)** · [`Live`](https://app.verloren.dev) | Stateless RS256 IAM + Redis sliding-window limiter on AWS EC2 (`Docker · GH Actions`) | `39.65 req/s @ 328ms p95` · `99.59% block` |
-| **🧩 [Midnight Plugin](https://github.com/Vinay2080/midnight-compact-plugin)** · [`Store`](https://plugins.jetbrains.com/plugin/33986-midnight-compact-language) | IntelliJ Platform DSL lexer, AST caching & compiler diagnostics (`Gradle CI/CD`) | `200+ downloads` · `741 tests (100%)` |
+| **🧩 [Midnight Plugin](https://github.com/Vinay2080/midnight-compact-plugin)** · [`Store`](https://plugins.jetbrains.com/plugin/33986-midnight-compact-language) | IntelliJ Platform DSL lexer, AST caching & compiler diagnostics (`Gradle CI/CD`) | `300+ downloads` · `741 tests (100%)` |
 | **☁️ [Robe of Feathers](https://github.com/Vinay2080/robe-of-feathers)** | Automated serverless student task platform (`Terraform IaC`) | `Reproducible IaC` |
 
 <br/>
