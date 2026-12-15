@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Vinay Patil — Backend, Distributed Systems & Cloud Engineer" />
+<img src="./assets/hero.svg" width="100%" alt="Vinay Patil — Systems, Backend & Cloud Engineer" />
 
 <br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Vinay2080-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vinay2080)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinay-patil-502b7b341/)
-[![Live Demo](https://img.shields.io/badge/Live_System-app.verloren.dev-10B981?style=for-the-badge&logo=icloud&logoColor=white)](https://app.verloren.dev)
-[![JetBrains Plugin](https://img.shields.io/badge/JetBrains-300%2B_Installs-7C3AED?style=for-the-badge&logo=jetbrains&logoColor=white)](https://plugins.jetbrains.com/plugin/33986-midnight-compact-language)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shaking.121@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Vinay2080-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/Vinay2080)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinay-patil-502b7b341/)
+[![Live System](https://img.shields.io/badge/Live_System-app.verloren.dev-059669?style=flat-square&logo=icloud&logoColor=white)](https://app.verloren.dev)
+[![JetBrains Plugin](https://img.shields.io/badge/JetBrains-300%2B_Installs-EA580C?style=flat-square&logo=jetbrains&logoColor=white)](https://plugins.jetbrains.com/plugin/33986-midnight-compact-language)
+[![Email](https://img.shields.io/badge/Email-shaking.121%40gmail.com-F1F5F9?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:shaking.121@gmail.com)
 
 <br/><br/>
 
-<img src="./assets/competence.svg" width="100%" alt="Engineering Competence & End-to-End Architecture Flow" />
+<img src="./assets/competence.svg" width="100%" alt="Architectural Footprint & Verified Production Proof" />
 
 </div>
 
@@ -34,7 +34,7 @@
 
 ### 🧰 Stack Symbols
 
-<img src="https://skillicons.dev/icons?i=java,spring,nodejs,ts,py,postgres,redis,mongodb,kafka,docker,aws,terraform,githubactions,linux,idea&perline=15" alt="Tech Stack Icons" />
+<img src="https://skillicons.dev/icons?i=java,spring,nodejs,ts,py,postgres,redis,mongodb,kafka,docker,aws,terraform,githubactions,linux,idea&perline=15&theme=light" alt="Tech Stack Icons" />
 
 <br/><br/>
 
@@ -43,17 +43,17 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vinay2080/Vinay2080/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vinay2080/Vinay2080/output/github-contribution-grid-snake.svg" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Vinay2080/Vinay2080/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/Vinay2080/Vinay2080/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
 
 <br/><br/>
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vinay2080&theme=tokyonight" width="96%" alt="GitHub Contribution Graph & Overview" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Vinay2080&theme=default" width="96%" alt="GitHub Contribution Graph & Overview" />
 
 <br/>
 
-<img height="175" src="https://streak-stats.demolab.com?user=Vinay2080&hide_border=true&theme=tokyonight" alt="GitHub contribution streak" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinay2080&layout=compact&hide_border=true&theme=tokyonight" alt="Most-used languages" />
+<img height="175" src="https://streak-stats.demolab.com?user=Vinay2080&hide_border=true&background=FFFFFF&ring=2563EB&fire=EA580C&currStreakNum=0F172A&sideNums=0F172A&currStreakLabel=2563EB&sideLabels=475569&dates=64748B" alt="GitHub contribution streak" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinay2080&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=0F172A&text_color=475569" alt="Most-used languages" />
 
 <br/><br/>
 

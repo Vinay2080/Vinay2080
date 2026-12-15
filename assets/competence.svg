@@ -1,121 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="295" viewBox="0 0 900 295" role="img" aria-label="Engineering Competence and System Flow">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="215" viewBox="0 0 900 215" role="img" aria-label="Architectural Footprint and Verified Production Proof">
   <defs>
-    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090D16"/>
-      <stop offset="100%" stop-color="#0F172A"/>
-    </linearGradient>
-    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0284C7"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
-    </linearGradient>
-    <linearGradient id="barIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#6366F1"/>
-      <stop offset="100%" stop-color="#38BDF8"/>
-    </linearGradient>
-    <linearGradient id="barEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#059669"/>
-      <stop offset="100%" stop-color="#34D399"/>
-    </linearGradient>
-    <linearGradient id="barViolet" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#7C3AED"/>
-      <stop offset="100%" stop-color="#C084FC"/>
-    </linearGradient>
+    <clipPath id="col1Clip"><rect x="28" y="64" width="198" height="126" rx="10"/></clipPath>
+    <clipPath id="col2Clip"><rect x="242" y="64" width="198" height="126" rx="10"/></clipPath>
+    <clipPath id="col3Clip"><rect x="456" y="64" width="198" height="126" rx="10"/></clipPath>
+    <clipPath id="col4Clip"><rect x="670" y="64" width="198" height="126" rx="10"/></clipPath>
     <style>
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
       .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-      .bar-anim-1 { animation: grow1 1.4s ease-out forwards; }
-      .bar-anim-2 { animation: grow2 1.6s ease-out forwards; }
-      .bar-anim-3 { animation: grow3 1.8s ease-out forwards; }
-      .bar-anim-4 { animation: grow4 2.0s ease-out forwards; }
-      @keyframes grow1 { from { width: 0; } to { width: 368px; } }
-      @keyframes grow2 { from { width: 0; } to { width: 352px; } }
-      @keyframes grow3 { from { width: 0; } to { width: 344px; } }
-      @keyframes grow4 { from { width: 0; } to { width: 336px; } }
     </style>
   </defs>
 
-  <!-- Outer card -->
-  <rect x="1" y="1" width="898" height="293" rx="15" fill="url(#panelBg)" stroke="#1E293B" stroke-width="1.2"/>
+  <!-- Crisp White Outer Card -->
+  <rect x="1" y="1" width="898" height="213" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
 
-  <!-- Section Title -->
-  <text x="28" y="34" fill="#64748B" font-size="10.5" font-weight="600" letter-spacing="1.4" class="mono">SYSTEM ARCHITECTURE &amp; ENGINEERING COMPETENCE</text>
-  <text x="734" y="34" fill="#475569" font-size="10.5" class="mono">END-TO-END OWNERSHIP</text>
+  <!-- Header -->
+  <text x="28" y="31" fill="#64748B" font-size="10.5" font-weight="700" letter-spacing="1.3" class="mono">ARCHITECTURAL FOOTPRINT</text>
+  <text x="868" y="31" fill="#94A3B8" font-size="10" font-weight="600" text-anchor="end" class="mono">PROOF IN PRODUCTION</text>
 
-  <!-- Pillar 1: Backend & Distributed Data -->
-  <rect x="28" y="50" width="256" height="142" rx="12" fill="#0B1120" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
-  <rect x="28" y="50" width="256" height="3" rx="1.5" fill="#38BDF8" opacity="0.8"/>
-  <!-- Server/DB glyph -->
-  <rect x="44" y="68" width="26" height="26" rx="6" fill="#082F49" stroke="#38BDF8" stroke-opacity="0.5"/>
-  <path d="M51 77 H63 M51 81 H63 M51 85 H63" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round"/>
-  <text x="80" y="79" fill="#38BDF8" font-size="10.5" font-weight="700" letter-spacing="0.8" class="mono">01 // BACKEND</text>
-  <text x="80" y="94" fill="#F1F5F9" font-size="13.5" font-weight="700" class="sans">Systems &amp; Data</text>
-  <text x="44" y="120" fill="#CBD5E1" font-size="11.5" class="sans">Java 25 · Spring Boot · Node.js</text>
-  <text x="44" y="138" fill="#94A3B8" font-size="11" class="sans">PostgreSQL · Redis · Kafka · Mongo</text>
-  <rect x="44" y="154" width="224" height="24" rx="6" fill="#0F172A" stroke="#1E293B"/>
-  <text x="54" y="170" fill="#38BDF8" font-size="10" font-weight="600" class="mono">ACID · Dual-DB Pools · Outbox</text>
-
-  <!-- Animated Connector 1 -> 2 -->
-  <line x1="286" y1="121" x2="320" y2="121" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 3"/>
-  <circle cx="286" cy="121" r="3.5" fill="#38BDF8">
-    <animate attributeName="cx" values="286;320" dur="1.5s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;0" dur="1.5s" repeatCount="indefinite"/>
+  <!-- Animated Horizontal Pipeline Trace Across Top of Pillars -->
+  <line x1="127" y1="49" x2="769" y2="49" stroke="#E2E8F0" stroke-width="1.8"/>
+  <circle cx="127" cy="49" r="3.5" fill="#2563EB"/>
+  <circle cx="341" cy="49" r="3.5" fill="#EA580C"/>
+  <circle cx="555" cy="49" r="3.5" fill="#059669"/>
+  <circle cx="769" cy="49" r="3.5" fill="#4F46E5"/>
+  <circle cx="127" cy="49" r="4" fill="#2563EB">
+    <animate attributeName="cx" values="127;341;555;769;127" dur="5.5s" repeatCount="indefinite"/>
+    <animate attributeName="fill" values="#2563EB;#EA580C;#059669;#4F46E5;#2563EB" dur="5.5s" repeatCount="indefinite"/>
   </circle>
 
-  <!-- Pillar 2: Cloud & Reliability -->
-  <rect x="322" y="50" width="256" height="142" rx="12" fill="#0B1120" stroke="#34D399" stroke-opacity="0.35" stroke-width="1.2"/>
-  <rect x="322" y="50" width="256" height="3" rx="1.5" fill="#34D399" opacity="0.8"/>
-  <!-- Cloud/Infra glyph -->
-  <rect x="338" y="68" width="26" height="26" rx="6" fill="#052E16" stroke="#34D399" stroke-opacity="0.5"/>
-  <path d="M345 84 H357 C359 84 360 82 359 80 C358 78 356 78 355 78 C354 75 350 74 348 76 C346 77 345 79 345 81 Z" fill="none" stroke="#34D399" stroke-width="1.6" stroke-linejoin="round"/>
-  <text x="374" y="79" fill="#34D399" font-size="10.5" font-weight="700" letter-spacing="0.8" class="mono">02 // CLOUD &amp; OPS</text>
-  <text x="374" y="94" fill="#F1F5F9" font-size="13.5" font-weight="700" class="sans">Infra &amp; Reliability</text>
-  <text x="338" y="120" fill="#CBD5E1" font-size="11.5" class="sans">AWS (EC2/S3/SES) · Docker · TF</text>
-  <text x="338" y="138" fill="#94A3B8" font-size="11" class="sans">GH Actions CI/CD · OTel · k6</text>
-  <rect x="338" y="154" width="224" height="24" rx="6" fill="#0F172A" stroke="#1E293B"/>
-  <text x="348" y="170" fill="#34D399" font-size="10" font-weight="600" class="mono">Multi-stage · Zero-downtime</text>
+  <!-- Column 1: Edge & Security -->
+  <rect x="28" y="64" width="198" height="126" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="28" y="64" width="198" height="3.5" fill="#2563EB" clip-path="url(#col1Clip)"/>
+  <text x="42" y="88" fill="#2563EB" font-size="10" font-weight="700" letter-spacing="0.8" class="mono">01 · EDGE &amp; AUTH</text>
+  <text x="42" y="109" fill="#0F172A" font-size="12" font-weight="700" class="sans">RS256 JWT &amp; RBAC</text>
+  <text x="42" y="127" fill="#475569" font-size="11" class="sans">Redis Sliding Limiter</text>
+  <rect x="42" y="148" width="170" height="26" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="127" y="165" fill="#1D4ED8" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">99.59% attack block</text>
 
-  <!-- Animated Connector 2 -> 3 -->
-  <line x1="580" y1="121" x2="614" y2="121" stroke="#334155" stroke-width="1.5" stroke-dasharray="4 3"/>
-  <circle cx="580" cy="121" r="3.5" fill="#34D399">
-    <animate attributeName="cx" values="580;614" dur="1.5s" begin="0.75s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0;1;1;0" dur="1.5s" begin="0.75s" repeatCount="indefinite"/>
-  </circle>
+  <!-- Column 2: Core & Concurrency -->
+  <rect x="242" y="64" width="198" height="126" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="242" y="64" width="198" height="3.5" fill="#EA580C" clip-path="url(#col2Clip)"/>
+  <text x="256" y="88" fill="#EA580C" font-size="10" font-weight="700" letter-spacing="0.8" class="mono">02 · CORE RUNTIME</text>
+  <text x="256" y="109" fill="#0F172A" font-size="12" font-weight="700" class="sans">Java 25 · Hexagonal</text>
+  <text x="256" y="127" fill="#475569" font-size="11" class="sans">Dual-DB Pool Isolation</text>
+  <rect x="256" y="148" width="170" height="26" rx="6" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1"/>
+  <text x="341" y="165" fill="#C2410C" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">39.65 rps @ 328ms</text>
 
-  <!-- Pillar 3: Developer Tooling & Static Safety -->
-  <rect x="616" y="50" width="256" height="142" rx="12" fill="#0B1120" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="1.2"/>
-  <rect x="616" y="50" width="256" height="3" rx="1.5" fill="#A78BFA" opacity="0.8"/>
-  <!-- AST/Code glyph -->
-  <rect x="632" y="68" width="26" height="26" rx="6" fill="#2E1065" stroke="#A78BFA" stroke-opacity="0.5"/>
-  <path d="M641 77 L637 81 L641 85 M649 77 L653 81 L649 85 M646 76 L644 86" fill="none" stroke="#C084FC" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="668" y="79" fill="#C084FC" font-size="10.5" font-weight="700" letter-spacing="0.8" class="mono">03 // TOOLING</text>
-  <text x="668" y="94" fill="#F1F5F9" font-size="13.5" font-weight="700" class="sans">Compilers &amp; Quality</text>
-  <text x="632" y="120" fill="#CBD5E1" font-size="11.5" class="sans">IntelliJ Platform SDK · DSL AST</text>
-  <text x="632" y="138" fill="#94A3B8" font-size="11" class="sans">ArchUnit · NullAway · SpotBugs</text>
-  <rect x="632" y="154" width="224" height="24" rx="6" fill="#0F172A" stroke="#1E293B"/>
-  <text x="642" y="170" fill="#C084FC" font-size="10" font-weight="600" class="mono">300+ Installs · 741 Tests</text>
+  <!-- Column 3: State & Streams -->
+  <rect x="456" y="64" width="198" height="126" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="456" y="64" width="198" height="3.5" fill="#059669" clip-path="url(#col3Clip)"/>
+  <text x="470" y="88" fill="#059669" font-size="10" font-weight="700" letter-spacing="0.8" class="mono">03 · STATE &amp; EVENTS</text>
+  <text x="470" y="109" fill="#0F172A" font-size="12" font-weight="700" class="sans">PostgreSQL · Mongo</text>
+  <text x="470" y="127" fill="#475569" font-size="11" class="sans">Kafka KRaft · Outbox</text>
+  <rect x="470" y="148" width="170" height="26" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="555" y="165" fill="#047857" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">ACID · 0 contention</text>
 
-  <!-- Competence Signal Bars (2x2 clean grid) -->
-  <!-- Row 1 Left -->
-  <text x="28" y="218" fill="#E2E8F0" font-size="11" font-weight="600" class="sans">Backend &amp; API Architecture</text>
-  <text x="430" y="218" fill="#38BDF8" font-size="10" text-anchor="end" class="mono">REST · WebSocket · Hexagonal</text>
-  <rect x="28" y="226" width="402" height="7" rx="3.5" fill="#1E293B"/>
-  <rect class="bar-anim-1" x="28" y="226" width="368" height="7" rx="3.5" fill="url(#barCyan)"/>
-
-  <!-- Row 1 Right -->
-  <text x="470" y="218" fill="#E2E8F0" font-size="11" font-weight="600" class="sans">Distributed Data &amp; Caching</text>
-  <text x="872" y="218" fill="#818CF8" font-size="10" text-anchor="end" class="mono">PostgreSQL · Redis · Kafka</text>
-  <rect x="470" y="226" width="402" height="7" rx="3.5" fill="#1E293B"/>
-  <rect class="bar-anim-2" x="470" y="226" width="352" height="7" rx="3.5" fill="url(#barIndigo)"/>
-
-  <!-- Row 2 Left -->
-  <text x="28" y="258" fill="#E2E8F0" font-size="11" font-weight="600" class="sans">Cloud, Containers &amp; CI/CD</text>
-  <text x="430" y="258" fill="#34D399" font-size="10" text-anchor="end" class="mono">AWS · Docker · Terraform · k6</text>
-  <rect x="28" y="266" width="402" height="7" rx="3.5" fill="#1E293B"/>
-  <rect class="bar-anim-3" x="28" y="266" width="344" height="7" rx="3.5" fill="url(#barEmerald)"/>
-
-  <!-- Row 2 Right -->
-  <text x="470" y="258" fill="#E2E8F0" font-size="11" font-weight="600" class="sans">Static Analysis &amp; IDE Tooling</text>
-  <text x="872" y="258" fill="#C084FC" font-size="10" text-anchor="end" class="mono">AST · Lexer · ArchUnit · CI</text>
-  <rect x="470" y="266" width="402" height="7" rx="3.5" fill="#1E293B"/>
-  <rect class="bar-anim-4" x="470" y="266" width="336" height="7" rx="3.5" fill="url(#barViolet)"/>
+  <!-- Column 4: Cloud & Tooling -->
+  <rect x="670" y="64" width="198" height="126" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="670" y="64" width="198" height="3.5" fill="#4F46E5" clip-path="url(#col4Clip)"/>
+  <text x="684" y="88" fill="#4F46E5" font-size="10" font-weight="700" letter-spacing="0.8" class="mono">04 · CLOUD &amp; AST</text>
+  <text x="684" y="109" fill="#0F172A" font-size="12" font-weight="700" class="sans">AWS EC2/S3 · Terraform</text>
+  <text x="684" y="127" fill="#475569" font-size="11" class="sans">IntelliJ SDK · GH CI/CD</text>
+  <rect x="684" y="148" width="170" height="26" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="769" y="165" fill="#4338CA" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">300+ installs · 741</text>
 </svg>
