@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Vinay Patil — Systems, Backend & Cloud Engineer" />
+<img src="./assets/hero-daylight.svg" width="100%" alt="Vinay Patil — Systems, Backend & Cloud Engineer" />
 
 <br/><br/>
 
@@ -12,7 +12,7 @@
 
 <br/><br/>
 
-<img src="./assets/competence.svg" width="100%" alt="Architectural Footprint & Verified Production Proof" />
+<img src="./assets/competence-daylight.svg" width="100%" alt="Architectural Footprint & Verified Production Proof" />
 
 </div>
 

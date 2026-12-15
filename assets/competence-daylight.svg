@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="215" viewBox="0 0 900 215" role="img" aria-label="Architectural Footprint and Verified Production Proof">
+  <defs>
+    <clipPath id="col1Clip"><rect x="28" y="64" width="198" height="126" rx="10"/></clipPath>
+    <clipPath id="col2Clip"><rect x="242" y="64" width="198" height="126" rx="10"/></clipPath>
+    <clipPath id="col3Clip"><rect x="456" y="64" width="198" height="126" rx="10"/></clipPath>
+    <clipPath id="col4Clip"><rect x="670" y="64" width="198" height="126" rx="10"/></clipPath>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Crisp White Outer Card -->
+  <rect x="1" y="1" width="898" height="213" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+
+  <!-- Header -->
+  <text x="28" y="31" fill="#64748B" font-size="10.5" font-weight="700" letter-spacing="1.3" class="mono">ARCHITECTURAL FOOTPRINT</text>
+  <text x="868" y="31" fill="#94A3B8" font-size="10" font-weight="600" text-anchor="end" class="mono">PROOF IN PRODUCTION</text>
+
+  <!-- Animated Horizontal Pipeline Trace Across Top of Pillars -->
+  <line x1="127" y1="49" x2="769" y2="49" stroke="#E2E8F0" stroke-width="1.8"/>
+  <circle cx="127" cy="49" r="3.5" fill="#2563EB"/>
+  <circle cx="341" cy="49" r="3.5" fill="#EA580C"/>
+  <circle cx="555" cy="49" r="3.5" fill="#059669"/>
+  <circle cx="769" cy="49" r="3.5" fill="#4F46E5"/>
+  <circle cx="127" cy="49" r="4" fill="#2563EB">
+    <animate attributeName="cx" values="127;341;555;769;127" dur="5.5s" repeatCount="indefinite"/>
+    <animate attributeName="fill" values="#2563EB;#EA580C;#059669;#4F46E5;#2563EB" dur="5.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Column 1: Edge & Security -->
+  <rect x="28" y="64" width="198" height="126" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="28" y="64" width="198" height="3.5" fill="#2563EB" clip-path="url(#col1Clip)"/>
+  <text x="42" y="88" fill="#2563EB" font-size="10" font-weight="700" letter-spacing="0.8" class="mono">01 · EDGE &amp; AUTH</text>
+  <text x="42" y="109" fill="#0F172A" font-size="12" font-weight="700" class="sans">RS256 JWT &amp; RBAC</text>
+  <text x="42" y="127" fill="#475569" font-size="11" class="sans">Redis Sliding Limiter</text>
+  <rect x="42" y="148" width="170" height="26" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="127" y="165" fill="#1D4ED8" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">99.59% attack block</text>
+
+  <!-- Column 2: Core & Concurrency -->
+  <rect x="242" y="64" width="198" height="126" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="242" y="64" width="198" height="3.5" fill="#EA580C" clip-path="url(#col2Clip)"/>
+  <text x="256" y="88" fill="#EA580C" font-size="10" font-weight="700" letter-spacing="0.8" class="mono">02 · CORE RUNTIME</text>
+  <text x="256" y="109" fill="#0F172A" font-size="12" font-weight="700" class="sans">Java 25 · Hexagonal</text>
+  <text x="256" y="127" fill="#475569" font-size="11" class="sans">Dual-DB Pool Isolation</text>
+  <rect x="256" y="148" width="170" height="26" rx="6" fill="#FFF7ED" stroke="#FED7AA" stroke-width="1"/>
+  <text x="341" y="165" fill="#C2410C" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">39.65 rps @ 328ms</text>
+
+  <!-- Column 3: State & Streams -->
+  <rect x="456" y="64" width="198" height="126" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="456" y="64" width="198" height="3.5" fill="#059669" clip-path="url(#col3Clip)"/>
+  <text x="470" y="88" fill="#059669" font-size="10" font-weight="700" letter-spacing="0.8" class="mono">03 · STATE &amp; EVENTS</text>
+  <text x="470" y="109" fill="#0F172A" font-size="12" font-weight="700" class="sans">PostgreSQL · Mongo</text>
+  <text x="470" y="127" fill="#475569" font-size="11" class="sans">Kafka KRaft · Outbox</text>
+  <rect x="470" y="148" width="170" height="26" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <text x="555" y="165" fill="#047857" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">ACID · 0 contention</text>
+
+  <!-- Column 4: Cloud & Tooling -->
+  <rect x="670" y="64" width="198" height="126" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="670" y="64" width="198" height="3.5" fill="#4F46E5" clip-path="url(#col4Clip)"/>
+  <text x="684" y="88" fill="#4F46E5" font-size="10" font-weight="700" letter-spacing="0.8" class="mono">04 · CLOUD &amp; AST</text>
+  <text x="684" y="109" fill="#0F172A" font-size="12" font-weight="700" class="sans">AWS EC2/S3 · Terraform</text>
+  <text x="684" y="127" fill="#475569" font-size="11" class="sans">IntelliJ SDK · GH CI/CD</text>
+  <rect x="684" y="148" width="170" height="26" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="769" y="165" fill="#4338CA" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">300+ installs · 741</text>
+</svg>
