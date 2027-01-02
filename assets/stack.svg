@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620">
+<defs>
+ <linearGradient id="g" x1="0" x2="1"><stop stop-color="#247bff"/><stop offset="1" stop-color="#ff354f"/></linearGradient>
+ <style>.t{font-family:Arial,sans-serif;fill:#f5f7fb}.m{font-family:monospace;fill:#a8b4c8}.chip{fill:#101c31;stroke:#247bff;stroke-opacity:.45}.chipr{fill:#161625;stroke:#ff354f;stroke-opacity:.45}</style>
+</defs>
+<rect width="1200" height="620" rx="32" fill="#070b16"/>
+<rect x="1" y="1" width="1198" height="618" rx="31" fill="none" stroke="url(#g)" stroke-opacity=".7" stroke-width="2"/>
+<text x="50" y="60" class="m" font-size="16">03 / STACK · ENGINEERING TOOLBOX</text>
+<text x="50" y="108" class="t" font-size="36" font-weight="800">THE STACK I USE</text>
+<g fill="none" stroke="#247bff" stroke-opacity=".25">
+ <ellipse cx="600" cy="315" rx="480" ry="105" transform="rotate(-8 600 315)"/>
+ <ellipse cx="600" cy="315" rx="390" ry="82" transform="rotate(12 600 315)"/>
+ <ellipse cx="600" cy="315" rx="300" ry="64" transform="rotate(-18 600 315)"/>
+</g>
+<g class="m" font-size="14" text-anchor="middle">
+ <rect x="55" y="155" width="260" height="44" rx="22" class="chip"/><text x="185" y="182">Java 21/25 · SQL · OOP · DSA</text>
+ <rect x="335" y="155" width="275" height="44" rx="22" class="chipr"/><text x="472" y="182">Spring Boot · MVC · Security</text>
+ <rect x="630" y="155" width="275" height="44" rx="22" class="chip"/><text x="767" y="182">Spring Modulith · Gateway</text>
+ <rect x="925" y="155" width="220" height="44" rx="22" class="chipr"/><text x="1035" y="182">Hibernate/JPA · JWT</text>
+
+ <rect x="135" y="295" width="290" height="44" rx="22" class="chipr"/><text x="280" y="322">PostgreSQL · MySQL · MongoDB</text>
+ <rect x="445" y="295" width="295" height="44" rx="22" class="chip"/><text x="592" y="322">Redis (Lua) · Bucket4j · Flyway</text>
+ <rect x="760" y="295" width="305" height="44" rx="22" class="chipr"/><text x="912" y="322">Apache Kafka (KRaft) · ArchUnit</text>
+
+ <rect x="55" y="445" width="285" height="44" rx="22" class="chip"/><text x="197" y="472">JUnit 5 · Mockito · Testcontainers</text>
+ <rect x="360" y="445" width="250" height="44" rx="22" class="chipr"/><text x="485" y="472">k6 · OpenTelemetry · Gradle</text>
+ <rect x="630" y="445" width="245" height="44" rx="22" class="chip"/><text x="752" y="472">Docker · GitHub Actions</text>
+ <rect x="895" y="445" width="250" height="44" rx="22" class="chipr"/><text x="1020" y="472">AWS (EC2/S3/SES) · R2</text>
+</g>
+<text x="50" y="562" class="m" font-size="14">Checkstyle · Maven · IntelliJ Platform SDK · FFmpeg · Node.js · Express.js · React Native · Terraform · Git · Linux</text>
+</svg>
