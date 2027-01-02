@@ -22,10 +22,10 @@
  <rect x="445" y="295" width="295" height="44" rx="22" class="chip"/><text x="592" y="322">Redis (Lua) · Bucket4j · Flyway</text>
  <rect x="760" y="295" width="305" height="44" rx="22" class="chipr"/><text x="912" y="322">Apache Kafka (KRaft) · ArchUnit</text>
 
- <rect x="55" y="445" width="285" height="44" rx="22" class="chip"/><text x="197" y="472">JUnit 5 · Mockito · Testcontainers</text>
- <rect x="360" y="445" width="250" height="44" rx="22" class="chipr"/><text x="485" y="472">k6 · OpenTelemetry · Gradle</text>
- <rect x="630" y="445" width="245" height="44" rx="22" class="chip"/><text x="752" y="472">Docker · GitHub Actions</text>
- <rect x="895" y="445" width="250" height="44" rx="22" class="chipr"/><text x="1020" y="472">AWS (EC2/S3/SES) · R2</text>
+ <rect x="55" y="445" width="305" height="44" rx="22" class="chip"/><text x="207" y="472">JUnit 5 · Mockito · Testcontainers</text>
+ <rect x="378" y="445" width="242" height="44" rx="22" class="chipr"/><text x="499" y="472">k6 · OpenTelemetry · Gradle</text>
+ <rect x="638" y="445" width="242" height="44" rx="22" class="chip"/><text x="759" y="472">Docker · GitHub Actions</text>
+ <rect x="898" y="445" width="247" height="44" rx="22" class="chipr"/><text x="1021" y="472">AWS (EC2/S3/SES) · R2</text>
 </g>
 <text x="50" y="562" class="m" font-size="14">Checkstyle · Maven · IntelliJ Platform SDK · FFmpeg · Node.js · Express.js · React Native · Terraform · Git · Linux</text>
 </svg>

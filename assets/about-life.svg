@@ -17,7 +17,7 @@
 <text x="76" y="388" class="m" font-size="14">Bucket4j Token-Bucket Limiting</text>
 <rect x="427" y="218" width="346" height="225" rx="22" class="c"/>
 <text x="453" y="260" class="t" font-size="18" font-weight="700">02 · DISTRIBUTED &amp; DATA</text>
-<text x="453" y="298" class="m" font-size="14">Spring Cloud Gateway · Virtual Threads</text>
+<text x="453" y="298" class="m" font-size="13.5">Cloud Gateway · Virtual Threads</text>
 <text x="453" y="328" class="m" font-size="14">Apache Kafka (KRaft) Event Contracts</text>
 <text x="453" y="358" class="m" font-size="14">PostgreSQL · Flyway · MongoDB</text>
 <text x="453" y="388" class="m" font-size="14">FFmpeg Video &amp; Cloudflare R2 CDN</text>
